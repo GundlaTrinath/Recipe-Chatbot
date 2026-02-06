@@ -1,0 +1,22 @@
+# Core ML/AI libraries
+transformers==4.36.2
+torch==2.1.2
+datasets==2.16.1
+sentencepiece==0.1.99
+accelerate==0.26.1
+
+# API Framework
+fastapi==0.109.0
+uvicorn==0.27.0
+pydantic==2.5.3
+
+# UI Framework
+streamlit==1.30.0
+
+# Utilities
+requests==2.31.0
+numpy==1.26.3
+tqdm==4.66.1
+
+# Optional: For better performance
+psutil==5.9.8

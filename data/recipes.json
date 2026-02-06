@@ -1,0 +1,477 @@
+[
+  {
+    "recipe_name": "Spanish Omelette",
+    "ingredients": ["eggs", "onions", "potatoes", "olive oil", "salt", "pepper"],
+    "instructions": "1. Peel and thinly slice potatoes and onions. 2. Heat olive oil in a large pan and fry potatoes until tender. 3. Add onions and cook until soft. 4. Beat eggs in a bowl with salt and pepper. 5. Drain oil from potatoes and onions, then mix with beaten eggs. 6. Pour mixture back into pan and cook over low heat until set. 7. Flip and cook other side until golden. 8. Serve hot or cold."
+  },
+  {
+    "recipe_name": "Scrambled Eggs with Onions",
+    "ingredients": ["eggs", "onions", "butter", "milk", "salt", "pepper"],
+    "instructions": "1. Dice onions finely. 2. Melt butter in a pan over medium heat. 3. Sauté onions until translucent. 4. Beat eggs with milk, salt, and pepper. 5. Pour eggs into pan with onions. 6. Stir gently until eggs are softly set. 7. Serve immediately."
+  },
+  {
+    "recipe_name": "Egg Fried Rice",
+    "ingredients": ["eggs", "rice", "onions", "soy sauce", "vegetable oil", "garlic", "peas"],
+    "instructions": "1. Cook rice and let it cool (day-old rice works best). 2. Beat eggs and scramble in hot oil, then set aside. 3. Sauté diced onions and garlic. 4. Add rice and stir-fry for 3-4 minutes. 5. Add peas, scrambled eggs, and soy sauce. 6. Mix well and serve hot."
+  },
+  {
+    "recipe_name": "French Onion Soup",
+    "ingredients": ["onions", "butter", "beef broth", "bread", "cheese", "thyme", "salt", "pepper"],
+    "instructions": "1. Slice onions thinly. 2. Melt butter in a large pot and add onions. 3. Cook onions slowly until caramelized (30-40 minutes). 4. Add beef broth and thyme, simmer for 20 minutes. 5. Ladle soup into bowls. 6. Top with toasted bread and cheese. 7. Broil until cheese melts and bubbles."
+  },
+  {
+    "recipe_name": "Egg Curry",
+    "ingredients": ["eggs", "onions", "tomatoes", "garlic", "ginger", "curry powder", "coconut milk", "oil"],
+    "instructions": "1. Hard boil eggs, peel and set aside. 2. Sauté chopped onions, garlic, and ginger in oil. 3. Add chopped tomatoes and cook until soft. 4. Stir in curry powder and cook for 2 minutes. 5. Add coconut milk and simmer. 6. Add halved eggs and cook for 5 minutes. 7. Serve with rice."
+  },
+  {
+    "recipe_name": "Pancakes",
+    "ingredients": ["eggs", "flour", "milk", "sugar", "baking powder", "butter", "vanilla"],
+    "instructions": "1. Mix flour, sugar, and baking powder in a bowl. 2. Beat eggs, milk, melted butter, and vanilla in another bowl. 3. Combine wet and dry ingredients until just mixed. 4. Heat a greased pan over medium heat. 5. Pour batter to form pancakes. 6. Flip when bubbles form. 7. Cook until golden on both sides."
+  },
+  {
+    "recipe_name": "Vegetable Stir Fry",
+    "ingredients": ["broccoli", "carrots", "bell peppers", "onions", "soy sauce", "garlic", "ginger", "oil"],
+    "instructions": "1. Cut all vegetables into bite-sized pieces. 2. Heat oil in a wok or large pan. 3. Add garlic and ginger, stir-fry for 30 seconds. 4. Add harder vegetables first (carrots, broccoli). 5. Add softer vegetables (peppers, onions). 6. Stir-fry until tender-crisp. 7. Add soy sauce and toss well."
+  },
+  {
+    "recipe_name": "Quiche Lorraine",
+    "ingredients": ["eggs", "bacon", "onions", "cheese", "cream", "pie crust", "nutmeg", "salt", "pepper"],
+    "instructions": "1. Preheat oven to 375°F. 2. Cook bacon until crispy, crumble and set aside. 3. Sauté onions until soft. 4. Beat eggs with cream, nutmeg, salt, and pepper. 5. Layer bacon, onions, and cheese in pie crust. 6. Pour egg mixture over. 7. Bake for 35-40 minutes until set and golden."
+  },
+  {
+    "recipe_name": "Deviled Eggs",
+    "ingredients": ["eggs", "mayonnaise", "mustard", "vinegar", "paprika", "salt", "pepper"],
+    "instructions": "1. Hard boil eggs for 10 minutes. 2. Cool in ice water, then peel. 3. Cut eggs in half lengthwise. 4. Remove yolks and place in a bowl. 5. Mash yolks with mayonnaise, mustard, vinegar, salt, and pepper. 6. Pipe or spoon mixture back into egg whites. 7. Sprinkle with paprika."
+  },
+  {
+    "recipe_name": "Chicken Soup",
+    "ingredients": ["chicken", "carrots", "celery", "onions", "garlic", "chicken broth", "bay leaves", "salt", "pepper"],
+    "instructions": "1. Sauté diced onions, carrots, and celery in a large pot. 2. Add garlic and cook for 1 minute. 3. Add chicken pieces and broth. 4. Add bay leaves, salt, and pepper. 5. Simmer for 30-40 minutes. 6. Remove chicken, shred meat, and return to pot. 7. Simmer for 10 more minutes and serve."
+  },
+  {
+    "recipe_name": "Pasta Carbonara",
+    "ingredients": ["pasta", "eggs", "bacon", "parmesan cheese", "garlic", "black pepper", "salt"],
+    "instructions": "1. Cook pasta according to package directions. 2. Cook bacon until crispy, reserve some fat. 3. Beat eggs with grated parmesan and black pepper. 4. Drain pasta, reserving some pasta water. 5. Toss hot pasta with bacon and garlic. 6. Remove from heat and quickly stir in egg mixture. 7. Add pasta water if needed for creamy sauce."
+  },
+  {
+    "recipe_name": "Egg Salad Sandwich",
+    "ingredients": ["eggs", "mayonnaise", "mustard", "celery", "onions", "bread", "lettuce", "salt", "pepper"],
+    "instructions": "1. Hard boil eggs, cool and peel. 2. Chop eggs and place in bowl. 3. Add finely diced celery and onions. 4. Mix in mayonnaise, mustard, salt, and pepper. 5. Refrigerate for 30 minutes. 6. Spread on bread with lettuce. 7. Make sandwich and serve."
+  },
+  {
+    "recipe_name": "Tomato Soup",
+    "ingredients": ["tomatoes", "onions", "garlic", "vegetable broth", "cream", "basil", "olive oil", "salt", "pepper"],
+    "instructions": "1. Sauté chopped onions and garlic in olive oil. 2. Add chopped tomatoes and cook for 10 minutes. 3. Add vegetable broth and simmer for 20 minutes. 4. Blend soup until smooth. 5. Stir in cream and basil. 6. Season with salt and pepper. 7. Serve hot with crusty bread."
+  },
+  {
+    "recipe_name": "Fried Eggs",
+    "ingredients": ["eggs", "butter", "salt", "pepper"],
+    "instructions": "1. Heat butter in a non-stick pan over medium heat. 2. Crack eggs into the pan. 3. Season with salt and pepper. 4. Cook until whites are set but yolks are still runny (sunny-side up). 5. For over-easy, gently flip and cook for 30 seconds more. 6. Serve immediately."
+  },
+  {
+    "recipe_name": "Mashed Potatoes",
+    "ingredients": ["potatoes", "butter", "milk", "salt", "pepper", "garlic"],
+    "instructions": "1. Peel and cube potatoes. 2. Boil in salted water until tender (15-20 minutes). 3. Drain and return to pot. 4. Add butter, warm milk, and minced garlic. 5. Mash until smooth and creamy. 6. Season with salt and pepper. 7. Serve hot with gravy or butter."
+  },
+  {
+    "recipe_name": "Caesar Salad",
+    "ingredients": ["romaine lettuce", "parmesan cheese", "croutons", "eggs", "garlic", "lemon juice", "olive oil", "anchovies"],
+    "instructions": "1. Make dressing: blend egg yolk, garlic, anchovies, and lemon juice. 2. Slowly add olive oil while blending. 3. Tear lettuce into bite-sized pieces. 4. Toss lettuce with dressing. 5. Add grated parmesan and croutons. 6. Toss again and serve immediately."
+  },
+  {
+    "recipe_name": "Grilled Cheese Sandwich",
+    "ingredients": ["bread", "cheese", "butter"],
+    "instructions": "1. Butter one side of each bread slice. 2. Place cheese between unbuttered sides. 3. Heat a pan over medium heat. 4. Place sandwich in pan, buttered side down. 5. Cook until golden brown (3-4 minutes). 6. Flip and cook other side until cheese melts. 7. Cut and serve hot."
+  },
+  {
+    "recipe_name": "Beef Tacos",
+    "ingredients": ["ground beef", "onions", "taco seasoning", "taco shells", "lettuce", "tomatoes", "cheese", "sour cream"],
+    "instructions": "1. Brown ground beef in a pan. 2. Add diced onions and cook until soft. 3. Stir in taco seasoning and water. 4. Simmer for 10 minutes. 5. Warm taco shells. 6. Fill shells with beef mixture. 7. Top with lettuce, tomatoes, cheese, and sour cream."
+  },
+  {
+    "recipe_name": "Mushroom Risotto",
+    "ingredients": ["arborio rice", "mushrooms", "onions", "white wine", "vegetable broth", "parmesan cheese", "butter", "garlic"],
+    "instructions": "1. Sauté diced onions and garlic in butter. 2. Add sliced mushrooms and cook until tender. 3. Add rice and stir for 2 minutes. 4. Add wine and stir until absorbed. 5. Add broth one ladle at a time, stirring constantly. 6. Continue until rice is creamy and tender (20-25 minutes). 7. Stir in parmesan and serve."
+  },
+  {
+    "recipe_name": "Chocolate Chip Cookies",
+    "ingredients": ["flour", "butter", "sugar", "brown sugar", "eggs", "vanilla", "baking soda", "chocolate chips", "salt"],
+    "instructions": "1. Preheat oven to 350°F. 2. Cream butter with sugars until fluffy. 3. Beat in eggs and vanilla. 4. Mix flour, baking soda, and salt in another bowl. 5. Combine wet and dry ingredients. 6. Fold in chocolate chips. 7. Drop spoonfuls on baking sheet and bake for 10-12 minutes."
+  },
+  {
+    "recipe_name": "Greek Salad",
+    "ingredients": ["cucumbers", "tomatoes", "red onions", "feta cheese", "olives", "olive oil", "lemon juice", "oregano"],
+    "instructions": "1. Chop cucumbers and tomatoes into chunks. 2. Slice red onions thinly. 3. Combine vegetables in a large bowl. 4. Add olives and crumbled feta cheese. 5. Drizzle with olive oil and lemon juice. 6. Sprinkle with oregano. 7. Toss gently and serve."
+  },
+  {
+    "recipe_name": "Banana Bread",
+    "ingredients": ["bananas", "flour", "eggs", "butter", "sugar", "baking soda", "vanilla", "salt"],
+    "instructions": "1. Preheat oven to 350°F. 2. Mash ripe bananas in a bowl. 3. Mix in melted butter, eggs, and vanilla. 4. Stir in sugar. 5. Add flour, baking soda, and salt. 6. Pour into greased loaf pan. 7. Bake for 60 minutes until toothpick comes out clean."
+  },
+  {
+    "recipe_name": "Chicken Alfredo",
+    "ingredients": ["chicken breast", "fettuccine pasta", "cream", "parmesan cheese", "butter", "garlic", "salt", "pepper"],
+    "instructions": "1. Cook pasta according to package directions. 2. Season and cook chicken in a pan until done, slice. 3. In same pan, melt butter and sauté garlic. 4. Add cream and simmer for 5 minutes. 5. Stir in parmesan until melted. 6. Toss pasta with sauce. 7. Top with sliced chicken and serve."
+  },
+  {
+    "recipe_name": "Vegetable Soup",
+    "ingredients": ["carrots", "celery", "onions", "potatoes", "tomatoes", "vegetable broth", "green beans", "garlic", "thyme"],
+    "instructions": "1. Dice all vegetables into small pieces. 2. Sauté onions, carrots, and celery in oil. 3. Add garlic and cook for 1 minute. 4. Add potatoes, tomatoes, and broth. 5. Simmer for 20 minutes. 6. Add green beans and thyme. 7. Cook for 10 more minutes and serve."
+  },
+  {
+    "recipe_name": "BBQ Ribs",
+    "ingredients": ["pork ribs", "bbq sauce", "onions", "garlic powder", "paprika", "brown sugar", "salt", "pepper"],
+    "instructions": "1. Preheat oven to 275°F. 2. Mix garlic powder, paprika, brown sugar, salt, and pepper. 3. Rub spice mix on ribs. 4. Wrap ribs in foil with sliced onions. 5. Bake for 2.5-3 hours. 6. Unwrap and brush with BBQ sauce. 7. Broil for 5 minutes until caramelized."
+  },
+  {
+    "recipe_name": "Lentil Soup",
+    "ingredients": ["lentils", "onions", "carrots", "celery", "garlic", "vegetable broth", "tomatoes", "cumin", "thyme"],
+    "instructions": "1. Rinse lentils and set aside. 2. Sauté diced onions, carrots, and celery. 3. Add garlic and cook for 1 minute. 4. Add lentils, broth, tomatoes, cumin, and thyme. 5. Bring to boil, then simmer for 30-35 minutes. 6. Season with salt and pepper. 7. Serve hot with crusty bread."
+  },
+  {
+    "recipe_name": "Fish Tacos",
+    "ingredients": ["white fish", "taco shells", "cabbage", "lime", "sour cream", "cilantro", "onions", "cumin", "paprika"],
+    "instructions": "1. Season fish with cumin, paprika, salt, and pepper. 2. Cook fish in a pan until flaky. 3. Shred cabbage and mix with lime juice. 4. Mix sour cream with chopped cilantro. 5. Warm taco shells. 6. Fill with fish, cabbage slaw, and sauce. 7. Top with diced onions and serve."
+  },
+  {
+    "recipe_name": "Shakshuka",
+    "ingredients": ["eggs", "tomatoes", "bell peppers", "onions", "garlic", "cumin", "paprika", "olive oil", "parsley"],
+    "instructions": "1. Sauté diced onions and bell peppers in olive oil. 2. Add garlic, cumin, and paprika. 3. Add crushed tomatoes and simmer for 10 minutes. 4. Make wells in sauce and crack eggs into them. 5. Cover and cook until eggs are set. 6. Garnish with parsley. 7. Serve with bread."
+  },
+  {
+    "recipe_name": "Beef Stew",
+    "ingredients": ["beef", "potatoes", "carrots", "onions", "beef broth", "tomato paste", "garlic", "thyme", "bay leaves"],
+    "instructions": "1. Cut beef into cubes and brown in a pot. 2. Remove beef and sauté onions and garlic. 3. Add tomato paste and cook for 2 minutes. 4. Return beef to pot with broth, thyme, and bay leaves. 5. Simmer for 1 hour. 6. Add potatoes and carrots. 7. Cook for 30 more minutes until tender."
+  },
+  {
+    "recipe_name": "Caprese Salad",
+    "ingredients": ["tomatoes", "mozzarella cheese", "basil", "olive oil", "balsamic vinegar", "salt", "pepper"],
+    "instructions": "1. Slice tomatoes and mozzarella into rounds. 2. Arrange alternating slices on a plate. 3. Tuck basil leaves between slices. 4. Drizzle with olive oil and balsamic vinegar. 5. Season with salt and pepper. 6. Let sit for 10 minutes for flavors to meld. 7. Serve at room temperature."
+  },
+  {
+    "recipe_name": "Chicken Stir Fry",
+    "ingredients": ["chicken breast", "broccoli", "bell peppers", "onions", "soy sauce", "garlic", "ginger", "cornstarch", "oil"],
+    "instructions": "1. Cut chicken into bite-sized pieces. 2. Mix soy sauce with cornstarch. 3. Heat oil in wok and cook chicken until done. 4. Remove chicken and stir-fry vegetables. 5. Add garlic and ginger. 6. Return chicken to wok. 7. Add soy sauce mixture and toss until coated."
+  },
+  {
+    "recipe_name": "Margherita Pizza",
+    "ingredients": ["pizza dough", "tomato sauce", "mozzarella cheese", "basil", "olive oil", "garlic", "salt"],
+    "instructions": "1. Preheat oven to 475°F. 2. Roll out pizza dough. 3. Spread tomato sauce evenly. 4. Scatter torn mozzarella on top. 5. Drizzle with olive oil. 6. Bake for 12-15 minutes until crust is golden. 7. Top with fresh basil and serve."
+  },
+  {
+    "recipe_name": "Spinach Salad",
+    "ingredients": ["spinach", "strawberries", "almonds", "red onions", "feta cheese", "balsamic vinegar", "olive oil", "honey"],
+    "instructions": "1. Wash and dry spinach leaves. 2. Slice strawberries. 3. Toast almonds lightly. 4. Thinly slice red onions. 5. Whisk together balsamic vinegar, olive oil, and honey. 6. Combine spinach, strawberries, onions, and almonds. 7. Drizzle with dressing and top with feta."
+  },
+  {
+    "recipe_name": "Stuffed Bell Peppers",
+    "ingredients": ["bell peppers", "ground beef", "rice", "onions", "tomato sauce", "cheese", "garlic", "cumin"],
+    "instructions": "1. Preheat oven to 375°F. 2. Cut tops off peppers and remove seeds. 3. Cook rice according to package. 4. Brown beef with diced onions and garlic. 5. Mix beef, rice, tomato sauce, and cumin. 6. Stuff peppers with mixture. 7. Top with cheese and bake for 30 minutes."
+  },
+  {
+    "recipe_name": "Egg Drop Soup",
+    "ingredients": ["eggs", "chicken broth", "cornstarch", "soy sauce", "ginger", "green onions", "sesame oil"],
+    "instructions": "1. Bring chicken broth to a boil. 2. Add grated ginger and soy sauce. 3. Mix cornstarch with water and add to broth. 4. Stir until slightly thickened. 5. Beat eggs and slowly drizzle into boiling soup while stirring. 6. Add sesame oil. 7. Garnish with sliced green onions."
+  },
+  {
+    "recipe_name": "Coleslaw",
+    "ingredients": ["cabbage", "carrots", "mayonnaise", "vinegar", "sugar", "salt", "pepper"],
+    "instructions": "1. Shred cabbage and carrots finely. 2. Mix mayonnaise, vinegar, sugar, salt, and pepper in a bowl. 3. Pour dressing over cabbage and carrots. 4. Toss until evenly coated. 5. Refrigerate for at least 1 hour. 6. Toss again before serving. 7. Serve cold."
+  },
+  {
+    "recipe_name": "Minestrone Soup",
+    "ingredients": ["onions", "carrots", "celery", "tomatoes", "kidney beans", "pasta", "vegetable broth", "garlic", "basil", "parmesan cheese"],
+    "instructions": "1. Sauté diced onions, carrots, and celery. 2. Add garlic and cook for 1 minute. 3. Add tomatoes, beans, and broth. 4. Simmer for 20 minutes. 5. Add pasta and cook until tender. 6. Stir in basil. 7. Serve with grated parmesan."
+  },
+  {
+    "recipe_name": "Potato Salad",
+    "ingredients": ["potatoes", "eggs", "mayonnaise", "mustard", "celery", "onions", "pickles", "salt", "pepper"],
+    "instructions": "1. Boil potatoes until tender, cool and dice. 2. Hard boil eggs, cool and chop. 3. Dice celery, onions, and pickles. 4. Mix potatoes, eggs, and vegetables. 5. Add mayonnaise and mustard. 6. Season with salt and pepper. 7. Refrigerate for 2 hours before serving."
+  },
+  {
+    "recipe_name": "Guacamole",
+    "ingredients": ["avocados", "lime juice", "tomatoes", "onions", "cilantro", "jalapeño", "salt", "garlic"],
+    "instructions": "1. Mash avocados in a bowl. 2. Add lime juice immediately. 3. Dice tomatoes, onions, jalapeño, and mince garlic. 4. Mix vegetables into avocado. 5. Chop cilantro and stir in. 6. Season with salt to taste. 7. Serve immediately with chips."
+  },
+  {
+    "recipe_name": "Chicken Noodle Soup",
+    "ingredients": ["chicken", "noodles", "carrots", "celery", "onions", "chicken broth", "garlic", "bay leaves", "thyme"],
+    "instructions": "1. Cook chicken in broth until done, remove and shred. 2. Sauté diced onions, carrots, and celery. 3. Add garlic and cook for 1 minute. 4. Add broth, bay leaves, and thyme. 5. Simmer for 20 minutes. 6. Add noodles and cook until tender. 7. Return chicken to pot and serve."
+  },
+  {
+    "recipe_name": "Hummus",
+    "ingredients": ["chickpeas", "tahini", "lemon juice", "garlic", "olive oil", "cumin", "salt", "paprika"],
+    "instructions": "1. Drain chickpeas, reserving liquid. 2. Blend chickpeas, tahini, lemon juice, and garlic. 3. Add olive oil while blending. 4. Add cumin and salt. 5. Blend until smooth, adding reserved liquid if needed. 6. Transfer to serving bowl. 7. Drizzle with olive oil and sprinkle with paprika."
+  },
+  {
+    "recipe_name": "Pork Chops",
+    "ingredients": ["pork chops", "onions", "garlic", "olive oil", "thyme", "salt", "pepper", "butter"],
+    "instructions": "1. Season pork chops with salt, pepper, and thyme. 2. Heat olive oil in a pan. 3. Sear pork chops for 4-5 minutes per side. 4. Remove and set aside. 5. Sauté sliced onions and garlic in same pan. 6. Add butter and return pork chops. 7. Cook for 2 more minutes and serve."
+  },
+  {
+    "recipe_name": "Apple Pie",
+    "ingredients": ["apples", "flour", "butter", "sugar", "cinnamon", "lemon juice", "eggs", "salt"],
+    "instructions": "1. Preheat oven to 375°F. 2. Make pie crust with flour, butter, and salt. 3. Slice apples and toss with sugar, cinnamon, and lemon juice. 4. Roll out half the dough for bottom crust. 5. Fill with apple mixture. 6. Cover with top crust, brush with beaten egg. 7. Bake for 45-50 minutes until golden."
+  },
+  {
+    "recipe_name": "Chicken Parmesan",
+    "ingredients": ["chicken breast", "breadcrumbs", "eggs", "parmesan cheese", "mozzarella cheese", "tomato sauce", "flour", "basil"],
+    "instructions": "1. Pound chicken breasts thin. 2. Dredge in flour, then beaten egg, then breadcrumbs mixed with parmesan. 3. Fry in oil until golden. 4. Place in baking dish and top with tomato sauce. 5. Cover with mozzarella. 6. Bake at 375°F for 20 minutes. 7. Garnish with basil."
+  },
+  {
+    "recipe_name": "Brownies",
+    "ingredients": ["chocolate", "butter", "eggs", "sugar", "flour", "cocoa powder", "vanilla", "salt"],
+    "instructions": "1. Preheat oven to 350°F. 2. Melt chocolate and butter together. 3. Beat eggs and sugar until fluffy. 4. Stir in melted chocolate mixture and vanilla. 5. Fold in flour, cocoa powder, and salt. 6. Pour into greased pan. 7. Bake for 25-30 minutes, don't overbake."
+  },
+  {
+    "recipe_name": "Corn Chowder",
+    "ingredients": ["corn", "potatoes", "onions", "bacon", "cream", "chicken broth", "butter", "thyme", "flour"],
+    "instructions": "1. Cook bacon until crispy, crumble and set aside. 2. Sauté diced onions in bacon fat. 3. Add flour and stir for 1 minute. 4. Add broth and diced potatoes. 5. Simmer until potatoes are tender. 6. Add corn, cream, and thyme. 7. Top with bacon and serve."
+  },
+  {
+    "recipe_name": "Falafel",
+    "ingredients": ["chickpeas", "onions", "garlic", "parsley", "cilantro", "cumin", "coriander", "flour", "baking powder"],
+    "instructions": "1. Soak chickpeas overnight, drain. 2. Blend chickpeas with onions, garlic, and herbs. 3. Add cumin, coriander, flour, and baking powder. 4. Form into small balls. 5. Refrigerate for 1 hour. 6. Deep fry until golden brown. 7. Serve in pita with tahini sauce."
+  },
+  {
+    "recipe_name": "Tiramisu",
+    "ingredients": ["ladyfinger cookies", "eggs", "mascarpone cheese", "sugar", "coffee", "cocoa powder", "vanilla"],
+    "instructions": "1. Brew strong coffee and let cool. 2. Beat egg yolks with sugar until pale. 3. Fold in mascarpone and vanilla. 4. Beat egg whites until stiff, fold into mascarpone mixture. 5. Dip ladyfingers in coffee briefly. 6. Layer cookies and cream mixture in dish. 7. Dust with cocoa powder and refrigerate overnight."
+  },
+  {
+    "recipe_name": "Pad Thai",
+    "ingredients": ["rice noodles", "shrimp", "eggs", "bean sprouts", "peanuts", "lime", "fish sauce", "tamarind", "garlic", "green onions"],
+    "instructions": "1. Soak rice noodles until soft. 2. Heat oil and scramble eggs, set aside. 3. Stir-fry shrimp and garlic. 4. Add noodles, fish sauce, and tamarind. 5. Add bean sprouts and green onions. 6. Return eggs to pan and toss. 7. Serve with lime wedges and crushed peanuts."
+  },
+  {
+    "recipe_name": "Beef Burgers",
+    "ingredients": ["ground beef", "onions", "garlic", "breadcrumbs", "eggs", "burger buns", "lettuce", "tomatoes", "cheese"],
+    "instructions": "1. Mix ground beef with diced onions, minced garlic, breadcrumbs, and egg. 2. Form into patties. 3. Season with salt and pepper. 4. Grill or pan-fry for 4-5 minutes per side. 5. Add cheese during last minute. 6. Toast buns lightly. 7. Assemble with lettuce, tomato, and condiments."
+  },
+  {
+    "recipe_name": "Chicken Wings",
+    "ingredients": ["chicken wings", "hot sauce", "butter", "garlic powder", "onion powder", "paprika", "salt", "pepper"],
+    "instructions": "1. Preheat oven to 400°F. 2. Toss wings with garlic powder, onion powder, paprika, salt, and pepper. 3. Bake for 45 minutes, turning once. 4. Melt butter and mix with hot sauce. 5. Toss baked wings in sauce. 6. Return to oven for 5 minutes. 7. Serve with ranch or blue cheese."
+  },
+  {
+    "recipe_name": "Clam Chowder",
+    "ingredients": ["clams", "potatoes", "onions", "bacon", "cream", "flour", "butter", "thyme", "clam juice"],
+    "instructions": "1. Cook bacon until crispy, crumble. 2. Sauté onions in bacon fat. 3. Add flour and stir for 1 minute. 4. Add clam juice and diced potatoes. 5. Simmer until potatoes are tender. 6. Add chopped clams, cream, and thyme. 7. Heat through, top with bacon."
+  },
+  {
+    "recipe_name": "Ramen Noodles",
+    "ingredients": ["ramen noodles", "eggs", "chicken broth", "soy sauce", "green onions", "garlic", "ginger", "sesame oil"],
+    "instructions": "1. Bring chicken broth to boil with garlic and ginger. 2. Add soy sauce and sesame oil. 3. Cook ramen noodles in broth. 4. Soft boil eggs (6-7 minutes). 5. Peel eggs and cut in half. 6. Serve noodles in bowls with broth. 7. Top with eggs and sliced green onions."
+  },
+  {
+    "recipe_name": "Macaroni and Cheese",
+    "ingredients": ["macaroni pasta", "cheese", "milk", "butter", "flour", "breadcrumbs", "mustard", "salt", "pepper"],
+    "instructions": "1. Cook macaroni according to package. 2. Make roux with butter and flour. 3. Gradually add milk, stirring constantly. 4. Add shredded cheese and mustard until melted. 5. Stir in cooked macaroni. 6. Transfer to baking dish and top with breadcrumbs. 7. Bake at 350°F for 20 minutes until bubbly."
+  },
+  {
+    "recipe_name": "Chicken Tikka Masala",
+    "ingredients": ["chicken", "onions", "tomatoes", "cream", "yogurt", "garlic", "ginger", "garam masala", "cumin", "coriander"],
+    "instructions": "1. Marinate chicken in yogurt and spices for 2 hours. 2. Grill or bake chicken until done, cut into pieces. 3. Sauté onions, garlic, and ginger. 4. Add tomatoes and spices, cook until thick. 5. Add cream and simmer. 6. Add chicken and cook for 10 minutes. 7. Serve with rice or naan."
+  },
+  {
+    "recipe_name": "Potato Pancakes",
+    "ingredients": ["potatoes", "onions", "eggs", "flour", "salt", "pepper", "oil"],
+    "instructions": "1. Grate potatoes and squeeze out excess moisture. 2. Grate onion. 3. Mix potatoes, onion, eggs, flour, salt, and pepper. 4. Heat oil in a pan. 5. Drop spoonfuls of mixture and flatten. 6. Fry until golden brown on both sides. 7. Serve with sour cream or applesauce."
+  },
+  {
+    "recipe_name": "Egg Foo Young",
+    "ingredients": ["eggs", "bean sprouts", "onions", "mushrooms", "soy sauce", "chicken broth", "cornstarch", "oil", "green onions"],
+    "instructions": "1. Beat eggs in a bowl. 2. Stir in bean sprouts, diced onions, and sliced mushrooms. 3. Heat oil in pan and pour in egg mixture to form patties. 4. Fry until golden, flip and cook other side. 5. Make gravy with broth, soy sauce, and cornstarch. 6. Pour gravy over egg patties. 7. Garnish with green onions."
+  },
+  {
+    "recipe_name": "Spaghetti Bolognese",
+    "ingredients": ["spaghetti", "ground beef", "onions", "garlic", "tomatoes", "tomato paste", "red wine", "basil", "oregano"],
+    "instructions": "1. Cook spaghetti according to package. 2. Brown ground beef with diced onions and garlic. 3. Add tomatoes, tomato paste, and wine. 4. Stir in basil and oregano. 5. Simmer for 30 minutes. 6. Season with salt and pepper. 7. Serve sauce over spaghetti with parmesan."
+  },
+  {
+    "recipe_name": "Tuna Salad",
+    "ingredients": ["tuna", "mayonnaise", "celery", "onions", "relish", "lemon juice", "salt", "pepper"],
+    "instructions": "1. Drain tuna well. 2. Flake tuna into a bowl. 3. Add finely diced celery and onions. 4. Mix in mayonnaise and relish. 5. Add lemon juice. 6. Season with salt and pepper. 7. Refrigerate for 30 minutes and serve on bread or crackers."
+  },
+  {
+    "recipe_name": "Baked Salmon",
+    "ingredients": ["salmon", "lemon", "garlic", "olive oil", "dill", "salt", "pepper"],
+    "instructions": "1. Preheat oven to 375°F. 2. Place salmon in baking dish. 3. Drizzle with olive oil and lemon juice. 4. Season with minced garlic, dill, salt, and pepper. 5. Top with lemon slices. 6. Bake for 15-20 minutes until fish flakes easily. 7. Serve immediately."
+  },
+  {
+    "recipe_name": "French Toast",
+    "ingredients": ["bread", "eggs", "milk", "vanilla", "cinnamon", "butter", "sugar"],
+    "instructions": "1. Beat eggs with milk, vanilla, and cinnamon. 2. Heat butter in a pan. 3. Dip bread slices in egg mixture. 4. Cook in pan until golden brown on both sides. 5. Sprinkle with sugar if desired. 6. Serve with maple syrup and butter. 7. Can top with fresh berries."
+  },
+  {
+    "recipe_name": "Pesto Pasta",
+    "ingredients": ["pasta", "basil", "pine nuts", "parmesan cheese", "garlic", "olive oil", "salt", "pepper"],
+    "instructions": "1. Cook pasta according to package. 2. Blend basil, pine nuts, parmesan, and garlic. 3. Slowly add olive oil while blending. 4. Season with salt and pepper. 5. Reserve pasta water before draining. 6. Toss pasta with pesto, adding pasta water to thin if needed. 7. Serve with extra parmesan."
+  },
+  {
+    "recipe_name": "Chicken Caesar Wrap",
+    "ingredients": ["chicken breast", "tortillas", "romaine lettuce", "parmesan cheese", "caesar dressing", "croutons"],
+    "instructions": "1. Season and grill chicken breast. 2. Slice chicken into strips. 3. Chop romaine lettuce. 4. Lay tortilla flat. 5. Layer lettuce, chicken, parmesan, and croutons. 6. Drizzle with caesar dressing. 7. Roll tightly and cut in half."
+  },
+  {
+    "recipe_name": "Chili Con Carne",
+    "ingredients": ["ground beef", "kidney beans", "tomatoes", "onions", "garlic", "chili powder", "cumin", "bell peppers", "tomato paste"],
+    "instructions": "1. Brown ground beef in large pot. 2. Add diced onions, bell peppers, and garlic. 3. Stir in chili powder and cumin. 4. Add tomatoes, tomato paste, and kidney beans. 5. Simmer for 45 minutes, stirring occasionally. 6. Season with salt and pepper. 7. Serve with rice, sour cream, and cheese."
+  },
+  {
+    "recipe_name": "Blueberry Muffins",
+    "ingredients": ["flour", "eggs", "milk", "butter", "sugar", "blueberries", "baking powder", "vanilla", "salt"],
+    "instructions": "1. Preheat oven to 375°F. 2. Mix flour, sugar, baking powder, and salt. 3. Beat eggs with milk, melted butter, and vanilla. 4. Combine wet and dry ingredients until just mixed. 5. Gently fold in blueberries. 6. Fill muffin cups 2/3 full. 7. Bake for 20-25 minutes until golden."
+  },
+  {
+    "recipe_name": "Chicken Quesadilla",
+    "ingredients": ["chicken breast", "tortillas", "cheese", "onions", "bell peppers", "cumin", "oil", "sour cream", "salsa"],
+    "instructions": "1. Cook and shred chicken, season with cumin. 2. Sauté sliced onions and bell peppers. 3. Heat tortilla in pan. 4. Layer cheese, chicken, and vegetables on half. 5. Fold tortilla in half. 6. Cook until cheese melts and tortilla is golden. 7. Cut into wedges and serve with sour cream and salsa."
+  },
+  {
+    "recipe_name": "Onion Rings",
+    "ingredients": ["onions", "flour", "eggs", "breadcrumbs", "milk", "paprika", "salt", "pepper", "oil"],
+    "instructions": "1. Slice onions into thick rings. 2. Separate rings. 3. Set up breading station: flour, beaten eggs with milk, breadcrumbs with paprika. 4. Dredge rings in flour, then egg, then breadcrumbs. 5. Heat oil to 375°F. 6. Fry rings until golden brown. 7. Drain on paper towels and season with salt."
+  },
+  {
+    "recipe_name": "Shrimp Scampi",
+    "ingredients": ["shrimp", "garlic", "white wine", "lemon juice", "butter", "parsley", "pasta", "red pepper flakes"],
+    "instructions": "1. Cook pasta according to package. 2. Sauté minced garlic in butter. 3. Add shrimp and cook until pink. 4. Add white wine, lemon juice, and red pepper flakes. 5. Simmer for 2-3 minutes. 6. Toss with cooked pasta. 7. Garnish with chopped parsley."
+  },
+  {
+    "recipe_name": "Beef Enchiladas",
+    "ingredients": ["ground beef", "tortillas", "enchilada sauce", "cheese", "onions", "sour cream", "cumin", "garlic"],
+    "instructions": "1. Preheat oven to 350°F. 2. Brown beef with diced onions and garlic. 3. Season with cumin and salt. 4. Fill tortillas with beef mixture and roll. 5. Place seam-side down in baking dish. 6. Cover with enchilada sauce and cheese. 7. Bake for 25 minutes, serve with sour cream."
+  },
+  {
+    "recipe_name": "Stuffed Mushrooms",
+    "ingredients": ["mushrooms", "cream cheese", "parmesan cheese", "garlic", "breadcrumbs", "parsley", "olive oil"],
+    "instructions": "1. Preheat oven to 375°F. 2. Remove mushroom stems and chop finely. 3. Mix chopped stems with cream cheese, parmesan, and minced garlic. 4. Stuff mushroom caps with mixture. 5. Top with breadcrumbs and drizzle with olive oil. 6. Bake for 20 minutes until golden. 7. Garnish with parsley."
+  },
+  {
+    "recipe_name": "Lasagna",
+    "ingredients": ["lasagna noodles", "ground beef", "ricotta cheese", "mozzarella cheese", "tomato sauce", "onions", "garlic", "basil", "oregano"],
+    "instructions": "1. Cook lasagna noodles according to package. 2. Brown beef with onions and garlic. 3. Add tomato sauce, basil, and oregano. 4. Mix ricotta with egg. 5. Layer: sauce, noodles, ricotta, mozzarella. 6. Repeat layers, ending with mozzarella. 7. Bake at 375°F for 45 minutes."
+  },
+  {
+    "recipe_name": "Carrot Cake",
+    "ingredients": ["carrots", "flour", "eggs", "sugar", "oil", "walnuts", "cinnamon", "baking soda", "cream cheese", "butter"],
+    "instructions": "1. Preheat oven to 350°F. 2. Mix flour, cinnamon, and baking soda. 3. Beat eggs, sugar, and oil. 4. Combine wet and dry ingredients. 5. Fold in grated carrots and walnuts. 6. Pour into greased pan and bake for 35 minutes. 7. Cool and frost with cream cheese frosting."
+  },
+  {
+    "recipe_name": "Cauliflower Rice",
+    "ingredients": ["cauliflower", "onions", "garlic", "olive oil", "salt", "pepper"],
+    "instructions": "1. Cut cauliflower into florets. 2. Pulse in food processor until rice-sized. 3. Heat olive oil in large pan. 4. Sauté diced onions and garlic. 5. Add cauliflower rice. 6. Cook for 5-7 minutes, stirring occasionally. 7. Season with salt and pepper."
+  },
+  {
+    "recipe_name": "Egg Benedict",
+    "ingredients": ["eggs", "english muffins", "bacon", "butter", "lemon juice", "vinegar", "salt", "cayenne pepper"],
+    "instructions": "1. Make hollandaise: blend egg yolks, lemon juice, salt, cayenne. Slowly add melted butter. 2. Cook bacon until crispy. 3. Poach eggs in simmering water with vinegar for 3-4 minutes. 4. Toast english muffins. 5. Layer muffin with bacon and poached egg. 6. Top with hollandaise sauce. 7. Serve immediately."
+  },
+  {
+    "recipe_name": "Chicken Satay",
+    "ingredients": ["chicken", "peanut butter", "soy sauce", "lime juice", "garlic", "ginger", "coconut milk", "curry powder", "brown sugar"],
+    "instructions": "1. Cut chicken into strips and thread on skewers. 2. Marinate in soy sauce, lime juice, garlic, and ginger for 1 hour. 3. Grill until cooked through. 4. Make sauce: heat peanut butter, coconut milk, curry powder, and brown sugar. 5. Stir until smooth. 6. Thin with water if needed. 7. Serve chicken with peanut sauce."
+  },
+  {
+    "recipe_name": "Garlic Bread",
+    "ingredients": ["bread", "butter", "garlic", "parsley", "parmesan cheese", "salt"],
+    "instructions": "1. Preheat oven to 375°F. 2. Mix softened butter with minced garlic and chopped parsley. 3. Add grated parmesan and salt. 4. Slice bread lengthwise. 5. Spread garlic butter generously on cut sides. 6. Wrap in foil and bake for 15 minutes. 7. Unwrap and broil for 2 minutes until golden."
+  },
+  {
+    "recipe_name": "Butternut Squash Soup",
+    "ingredients": ["butternut squash", "onions", "vegetable broth", "cream", "garlic", "sage", "olive oil", "salt", "pepper"],
+    "instructions": "1. Peel and cube butternut squash. 2. Roast squash with olive oil at 400°F for 30 minutes. 3. Sauté onions and garlic. 4. Add roasted squash and broth. 5. Simmer for 15 minutes. 6. Blend until smooth. 7. Stir in cream and sage, season to taste."
+  },
+  {
+    "recipe_name": "Crab Cakes",
+    "ingredients": ["crab meat", "breadcrumbs", "eggs", "mayonnaise", "mustard", "onions", "parsley", "lemon juice", "old bay seasoning"],
+    "instructions": "1. Mix crab meat with breadcrumbs, beaten egg, mayonnaise, and mustard. 2. Add finely diced onions, parsley, lemon juice, and Old Bay. 3. Form into patties. 4. Refrigerate for 30 minutes. 5. Pan-fry in butter until golden brown on both sides. 6. Drain on paper towels. 7. Serve with tartar sauce and lemon wedges."
+  },
+  {
+    "recipe_name": "Eggplant Parmesan",
+    "ingredients": ["eggplant", "eggs", "breadcrumbs", "parmesan cheese", "mozzarella cheese", "tomato sauce", "basil", "flour"],
+    "instructions": "1. Slice eggplant and salt to remove moisture. 2. Dredge in flour, egg, then breadcrumbs with parmesan. 3. Fry until golden brown. 4. Layer in baking dish: sauce, eggplant, mozzarella. 5. Repeat layers. 6. Bake at 375°F for 25 minutes. 7. Garnish with fresh basil."
+  },
+  {
+    "recipe_name": "Pumpkin Pie",
+    "ingredients": ["pumpkin puree", "eggs", "cream", "brown sugar", "cinnamon", "nutmeg", "ginger", "pie crust", "vanilla"],
+    "instructions": "1. Preheat oven to 375°F. 2. Mix pumpkin puree with eggs, cream, and brown sugar. 3. Add cinnamon, nutmeg, ginger, and vanilla. 4. Pour into unbaked pie crust. 5. Bake for 50-60 minutes until set. 6. Cool completely. 7. Serve with whipped cream."
+  },
+  {
+    "recipe_name": "Sweet and Sour Chicken",
+    "ingredients": ["chicken", "pineapple", "bell peppers", "onions", "vinegar", "ketchup", "brown sugar", "soy sauce", "cornstarch"],
+    "instructions": "1. Cut chicken into cubes and fry until golden. 2. Stir-fry bell peppers and onions. 3. Mix vinegar, ketchup, brown sugar, and soy sauce. 4. Add pineapple chunks and sauce to vegetables. 5. Thicken with cornstarch mixture. 6. Add chicken and toss to coat. 7. Serve over rice."
+  },
+  {
+    "recipe_name": "Chicken Pot Pie",
+    "ingredients": ["chicken", "carrots", "peas", "onions", "butter", "flour", "chicken broth", "cream", "pie crust", "thyme"],
+    "instructions": "1. Preheat oven to 400°F. 2. Cook chicken and dice. 3. Make roux with butter and flour. 4. Add broth and cream, stir until thick. 5. Add chicken, vegetables, and thyme. 6. Pour into pie dish lined with crust. 7. Cover with top crust, cut vents, and bake for 35 minutes."
+  },
+  {
+    "recipe_name": "Beef Tacos with Eggs",
+    "ingredients": ["ground beef", "eggs", "taco shells", "cheese", "onions", "salsa", "taco seasoning", "sour cream"],
+    "instructions": "1. Brown ground beef with diced onions. 2. Add taco seasoning and water, simmer. 3. Scramble eggs separately. 4. Warm taco shells. 5. Fill shells with beef and scrambled eggs. 6. Top with cheese and salsa. 7. Serve with sour cream."
+  },
+  {
+    "recipe_name": "Asian Egg Noodles",
+    "ingredients": ["egg noodles", "eggs", "soy sauce", "sesame oil", "green onions", "garlic", "ginger", "vegetables"],
+    "instructions": "1. Cook egg noodles according to package. 2. Scramble eggs and set aside. 3. Stir-fry garlic, ginger, and mixed vegetables. 4. Add cooked noodles and soy sauce. 5. Toss with sesame oil. 6. Add scrambled eggs. 7. Garnish with sliced green onions."
+  },
+  {
+    "recipe_name": "Onion Bhaji",
+    "ingredients": ["onions", "chickpea flour", "cumin", "coriander", "turmeric", "chili powder", "baking soda", "water", "oil"],
+    "instructions": "1. Slice onions thinly. 2. Mix chickpea flour with spices and baking soda. 3. Add water to make thick batter. 4. Mix onions into batter until coated. 5. Heat oil to 375°F. 6. Drop spoonfuls into hot oil. 7. Fry until golden and crispy, drain and serve."
+  },
+  {
+    "recipe_name": "Egg and Cheese Burrito",
+    "ingredients": ["eggs", "cheese", "tortillas", "onions", "bell peppers", "salsa", "sour cream", "oil"],
+    "instructions": "1. Scramble eggs with diced onions and bell peppers. 2. Warm tortilla. 3. Layer eggs down center of tortilla. 4. Add shredded cheese. 5. Fold in sides and roll tightly. 6. Optional: grill burrito until crispy. 7. Serve with salsa and sour cream."
+  },
+  {
+    "recipe_name": "Caramelized Onion Tart",
+    "ingredients": ["onions", "puff pastry", "cheese", "eggs", "cream", "thyme", "butter", "balsamic vinegar"],
+    "instructions": "1. Slowly cook sliced onions in butter for 40 minutes until caramelized. 2. Add balsamic vinegar. 3. Roll out puff pastry and place in tart pan. 4. Spread onions on pastry. 5. Mix eggs with cream and thyme. 6. Pour over onions and top with cheese. 7. Bake at 375°F for 30 minutes."
+  },
+  {
+    "recipe_name": "Egg Biryani",
+    "ingredients": ["eggs", "basmati rice", "onions", "tomatoes", "yogurt", "garam masala", "saffron", "mint", "ghee"],
+    "instructions": "1. Hard boil eggs, peel and fry until golden. 2. Cook rice halfway. 3. Fry sliced onions until crispy. 4. Layer rice, fried eggs, onions, and yogurt in pot. 5. Add saffron soaked in milk. 6. Cover and cook on low heat for 20 minutes. 7. Garnish with mint and fried onions."
+  },
+  {
+    "recipe_name": "Pickled Onions",
+    "ingredients": ["red onions", "vinegar", "sugar", "salt", "peppercorns", "bay leaves"],
+    "instructions": "1. Slice red onions thinly. 2. Pack into sterilized jar. 3. Heat vinegar, sugar, salt, peppercorns, and bay leaves until sugar dissolves. 4. Pour hot liquid over onions. 5. Let cool to room temperature. 6. Seal jar and refrigerate. 7. Ready to eat after 24 hours, keeps for 3 weeks."
+  },
+  {
+    "recipe_name": "Scotch Eggs",
+    "ingredients": ["eggs", "sausage meat", "breadcrumbs", "flour", "oil"],
+    "instructions": "1. Soft boil eggs for 5 minutes, cool and peel. 2. Wrap each egg in sausage meat. 3. Roll in flour, then beaten egg, then breadcrumbs. 4. Heat oil to 350°F. 5. Deep fry until golden brown (about 7-8 minutes). 6. Drain on paper towels. 7. Serve hot or cold."
+  },
+  {
+    "recipe_name": "Onion Gravy",
+    "ingredients": ["onions", "butter", "flour", "beef broth", "worcestershire sauce", "thyme", "salt", "pepper"],
+    "instructions": "1. Slice onions thinly. 2. Cook in butter over medium-low heat for 20 minutes until caramelized. 3. Sprinkle with flour and stir for 2 minutes. 4. Gradually add beef broth, stirring constantly. 5. Add worcestershire sauce and thyme. 6. Simmer until thickened. 7. Season with salt and pepper."
+  },
+  {
+    "recipe_name": "Japanese Omelette (Tamagoyaki)",
+    "ingredients": ["eggs", "soy sauce", "mirin", "sugar", "oil"],
+    "instructions": "1. Beat eggs with soy sauce, mirin, and sugar. 2. Heat rectangular pan and oil lightly. 3. Pour thin layer of egg mixture. 4. When partially set, roll into a log. 5. Push to one end and add another layer. 6. Roll again, incorporating previous roll. 7. Repeat until all egg is used, slice and serve."
+  },
+  {
+    "recipe_name": "Egg and Potato Hash",
+    "ingredients": ["eggs", "potatoes", "onions", "bell peppers", "paprika", "oil", "salt", "pepper"],
+    "instructions": "1. Dice potatoes small and parboil for 5 minutes. 2. Heat oil in large pan. 3. Add potatoes and cook until crispy. 4. Add diced onions and bell peppers. 5. Season with paprika, salt, and pepper. 6. Make wells and crack eggs into them. 7. Cover and cook until eggs are set."
+  },
+  {
+    "recipe_name": "Blooming Onion",
+    "ingredients": ["large onion", "flour", "eggs", "breadcrumbs", "paprika", "cayenne pepper", "garlic powder", "oil"],
+    "instructions": "1. Cut onion to create 'petals' without cutting through bottom. 2. Soak in ice water for 30 minutes. 3. Mix flour with spices. 4. Dredge onion in flour, then beaten eggs, then breadcrumbs. 5. Refrigerate for 30 minutes. 6. Deep fry at 375°F for 3-4 minutes. 7. Serve with dipping sauce."
+  },
+  {
+    "recipe_name": "Cloud Eggs",
+    "ingredients": ["eggs", "parmesan cheese", "chives", "salt", "pepper"],
+    "instructions": "1. Preheat oven to 450°F. 2. Separate egg whites and yolks. 3. Whip whites with salt until stiff peaks form. 4. Fold in grated parmesan. 5. Form clouds on baking sheet, make well in center. 6. Bake for 3 minutes. 7. Add yolk to each well, bake 3 more minutes, garnish with chives."
+  }
+]
